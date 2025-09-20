@@ -5,8 +5,11 @@ node_modules/
 
 # Expo
 .expo/
+.expo/devices.json
+.expo/README.md
 dist/
 web-build/
+web-report/
 expo-env.d.ts
 
 # Native
@@ -23,15 +26,55 @@ expo-env.d.ts
 
 # debug
 npm-debug.*
+npm-debug.log*
 yarn-debug.*
+yarn-debug.log*
 yarn-error.*
+yarn-error.log*
+*.log
 
 # macOS
 .DS_Store
+.DS_Store*
 *.pem
 
-# local env files
-.env*.local
+# Windows
+Thumbs.db
+ehthumbs_vista.db
+ehthumbs.db
 
-# typescript
+# IDEs and Editors
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+env.d.ts
+
+# Build and cache files
+.cache/
+coverage/
+.nyc_output/
+tsconfig.tsbuildinfo
+
+# EAS (Expo Application Services)
+.eas/
+eas-build-*
+
+# Android
+android/captures/
+android/app/build/
+ios/build/
+ios/Pods/
+ios/*.xcworkspace
+ios/*.xcodeproj/xcuserdata
+
+# TypeScript
 *.tsbuildinfo
